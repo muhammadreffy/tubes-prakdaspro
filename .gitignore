@@ -1,0 +1,4 @@
+quizmaster
+*.exe
+*.o
+.DS_Store

@@ -1,0 +1,30 @@
+EASY|Hasil dari 15 + 27 adalah...|40|42|43|45|B
+EASY|Hasil dari 8 x 9 adalah...|63|72|81|64|B
+EASY|Akar kuadrat dari 144 adalah...|11|12|13|14|B
+EASY|Jumlah sudut dalam sebuah segitiga adalah...|90 derajat|180 derajat|270 derajat|360 derajat|B
+EASY|Bilangan prima terkecil adalah...|1|2|3|5|B
+EASY|Hasil dari 100 dibagi 4 adalah...|20|25|30|40|B
+EASY|Keliling persegi dengan panjang sisi 6 cm adalah...|12 cm|18 cm|24 cm|36 cm|C
+EASY|Hasil dari 2 pangkat 5 adalah...|16|32|64|10|B
+EASY|Nilai desimal dari pecahan 3/4 adalah...|0,25|0,50|0,75|0,80|C
+EASY|Bangun datar yang memiliki empat sisi sama panjang dan empat sudut siku-siku adalah...|Persegi panjang|Belah ketupat|Persegi|Trapesium|C
+MEDIUM|Nilai x yang memenuhi persamaan 3x + 5 = 20 adalah...|3|4|5|6|C
+MEDIUM|Luas lingkaran dengan jari-jari 7 cm (pi = 22/7) adalah...|44 cm2|88 cm2|154 cm2|308 cm2|C
+MEDIUM|Hasil dari 15% dari 200 adalah...|20|25|30|35|C
+MEDIUM|FPB (Faktor Persekutuan Terbesar) dari 24 dan 36 adalah...|6|8|12|18|C
+MEDIUM|Jika sebuah segitiga siku-siku memiliki sisi tegak 6 cm dan 8 cm, sisi miringnya adalah...|9 cm|10 cm|12 cm|14 cm|B
+MEDIUM|Nilai dari logaritma basis 10 untuk 1000 adalah...|2|3|4|10|B
+MEDIUM|Rata-rata dari data 4, 6, 8, 10, 12 adalah...|7|8|9|10|B
+MEDIUM|Gradien garis dengan persamaan y = 4x - 7 adalah...|-7|4|7|-4|B
+MEDIUM|KPK (Kelipatan Persekutuan Terkecil) dari 6 dan 8 adalah...|12|16|24|48|C
+MEDIUM|Hasil dari (5 + 3) x 4 - 6 adalah...|24|26|28|32|B
+HARD|Turunan pertama dari fungsi f(x) = 3x^2 + 4x - 5 adalah...|6x + 4|3x + 4|6x - 5|6x^2 + 4|A
+HARD|Jumlah 10 suku pertama deret aritmetika 2, 5, 8, 11, ... adalah...|145|155|165|175|B
+HARD|Nilai dari sin 30 derajat + cos 60 derajat adalah...|0|0,5|1|1,5|C
+HARD|Determinan dari matriks 2x2 dengan baris pertama (3, 2) dan baris kedua (1, 4) adalah...|8|10|12|14|B
+HARD|Banyaknya cara menyusun 4 buku berbeda secara berjajar adalah...|12|16|24|32|C
+HARD|Hasil integral tak tentu dari 6x^2 dx adalah...|2x^3 + C|3x^3 + C|6x^3 + C|12x + C|A
+HARD|Jika f(x) = 2x + 1 dan g(x) = x^2, maka nilai (f o g)(3) adalah...|17|19|25|49|B
+HARD|Median dari data terurut 3, 5, 7, 8, 10, 12, 15, 18 adalah...|8|9|10|8,5|B
+HARD|Nilai dari faktorial 5! dibagi 3! adalah...|10|15|20|30|C
+HARD|Akar-akar persamaan kuadrat x^2 - 5x + 6 = 0 adalah...|1 dan 6|-2 dan -3|2 dan 3|-1 dan 6|C
