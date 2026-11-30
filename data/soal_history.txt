@@ -1,0 +1,30 @@
+EASY|Proklamasi Kemerdekaan Indonesia dibacakan oleh...|Mohammad Hatta|Soekarno|Soedirman|Ahmad Soebardjo|B
+EASY|Kerajaan Hindu tertua di Indonesia adalah...|Majapahit|Sriwijaya|Kutai|Singasari|C
+EASY|Sumpah Pemuda diikrarkan pada tanggal...|28 Oktober 1928|17 Agustus 1945|10 November 1945|20 Mei 1908|A
+EASY|Pahlawan nasional yang dijuluki Bapak Pendidikan Nasional adalah...|Ki Hajar Dewantara|R.A. Kartini|Dewi Sartika|HOS Tjokroaminoto|A
+EASY|Perang Dunia II berakhir pada tahun...|1942|1944|1945|1948|C
+EASY|Kerajaan maritim Buddha terbesar di Nusantara yang berpusat di Sumatera adalah...|Majapahit|Mataram|Sriwijaya|Tarumanegara|C
+EASY|Pencipta lagu kebangsaan Indonesia Raya adalah...|Ismail Marzuki|W.R. Supratman|C. Simanjuntak|Ibu Sud|B
+EASY|Hari Pahlawan diperingati untuk mengenang pertempuran di kota...|Bandung|Yogyakarta|Surabaya|Semarang|C
+EASY|Organisasi pergerakan nasional pertama di Indonesia yang berdiri tahun 1908 adalah...|Sarekat Islam|Budi Utomo|Indische Partij|Perhimpunan Indonesia|B
+EASY|Penjajah Eropa yang pertama kali datang ke Nusantara pada tahun 1511 adalah...|Belanda|Inggris|Portugis|Spanyol|C
+MEDIUM|Patih terkenal dari Kerajaan Majapahit yang mengucapkan Sumpah Palapa adalah...|Hayam Wuruk|Gajah Mada|Ken Arok|Kertanegara|B
+MEDIUM|Peristiwa penculikan Soekarno dan Hatta ke luar Jakarta sebelum proklamasi disebut peristiwa...|Bandung Lautan Api|Rengasdengklok|Linggarjati|Renville|B
+MEDIUM|Konferensi Asia Afrika (KAA) tahun 1955 diselenggarakan di kota...|Jakarta|Bogor|Bandung|Yogyakarta|C
+MEDIUM|Tembok Berlin yang memisahkan Jerman Barat dan Jerman Timur runtuh pada tahun...|1985|1989|1991|1995|B
+MEDIUM|Perjanjian yang mengakui kedaulatan Indonesia secara resmi oleh Belanda tahun 1949 adalah...|Perjanjian Roem-Royen|Konferensi Meja Bundar|Perjanjian Renville|Perjanjian Linggarjati|B
+MEDIUM|Peradaban kuno yang membangun Piramida Giza terletak di...|Mesopotamia|Mesir|Yunani|Romawi|B
+MEDIUM|Penjelajah yang memimpin ekspedisi pertama yang berhasil mengelilingi dunia adalah...|Christopher Columbus|Vasco da Gama|Ferdinand Magellan|Marco Polo|C
+MEDIUM|Serangan Umum 1 Maret 1949 terjadi di kota...|Surabaya|Semarang|Yogyakarta|Solo|C
+MEDIUM|Revolusi Industri pertama kali dimulai di negara...|Prancis|Jerman|Inggris|Amerika Serikat|C
+MEDIUM|Nama kapal yang tenggelam pada pelayaran perdananya tahun 1912 adalah...|Lusitania|Titanic|Britannic|Olympic|B
+HARD|Kerajaan Islam pertama di Nusantara yang berdiri di Aceh pada abad ke-13 adalah...|Demak|Samudera Pasai|Ternate|Gowa-Tallo|B
+HARD|Tokoh yang mengetik naskah Proklamasi Kemerdekaan Indonesia adalah...|B.M. Diah|Sayuti Melik|Sukarni|Wikana|B
+HARD|Perang Diponegoro melawan pemerintah kolonial Belanda berlangsung pada tahun...|1815-1820|1825-1830|1835-1840|1845-1850|B
+HARD|Perjanjian Tordesillas tahun 1494 membagi wilayah penjelajahan dunia antara...|Inggris dan Prancis|Spanyol dan Portugis|Belanda dan Inggris|Portugis dan Belanda|B
+HARD|Ibu kota Kerajaan Majapahit terletak di daerah...|Kediri|Trowulan|Singosari|Blitar|B
+HARD|Dekrit Presiden 5 Juli 1959 menandai dimulainya masa...|Demokrasi Liberal|Demokrasi Terpimpin|Orde Baru|Reformasi|B
+HARD|Kaisar pertama Dinasti Qin yang berhasil menyatukan Tiongkok adalah...|Kublai Khan|Qin Shi Huang|Sun Yat-sen|Liu Bang|B
+HARD|Peristiwa pengeboman kota Hiroshima oleh Sekutu terjadi pada tanggal...|6 Agustus 1945|9 Agustus 1945|14 Agustus 1945|15 Agustus 1945|A
+HARD|Pendiri organisasi Muhammadiyah di Yogyakarta pada tahun 1912 adalah...|K.H. Hasyim Asy'ari|K.H. Ahmad Dahlan|K.H. Agus Salim|Buya Hamka|B
+HARD|Sistem tanam paksa (Cultuurstelsel) di Hindia Belanda diperkenalkan oleh...|Herman Willem Daendels|Thomas Stamford Raffles|Johannes van den Bosch|Jan Pieterszoon Coen|C
