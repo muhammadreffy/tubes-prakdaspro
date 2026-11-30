@@ -1,0 +1,30 @@
+EASY|Kepanjangan dari CPU pada komputer adalah...|Central Processing Unit|Computer Personal Unit|Central Program Utility|Control Processing Unit|A
+EASY|Perangkat keras yang digunakan untuk mengetik adalah...|Mouse|Monitor|Keyboard|Printer|C
+EASY|Sistem operasi sumber terbuka yang menggunakan logo penguin adalah...|Windows|macOS|Linux|DOS|C
+EASY|Kepanjangan dari RAM adalah...|Read Access Memory|Random Access Memory|Run All Memory|Rapid Access Module|B
+EASY|Peramban web (browser) yang dikembangkan oleh Google adalah...|Safari|Firefox|Edge|Chrome|D
+EASY|Satuan terkecil data dalam komputer yang bernilai 0 atau 1 adalah...|Byte|Bit|Kilobyte|Megabyte|B
+EASY|Tombol pintasan pada Windows untuk menyalin teks adalah...|Ctrl + V|Ctrl + X|Ctrl + C|Ctrl + Z|C
+EASY|Perangkat yang berfungsi menampilkan gambar ke layar adalah...|Scanner|Monitor|Speaker|Modem|B
+EASY|Kepanjangan dari URL adalah...|Uniform Resource Locator|Universal Reference Link|Unified Routing Line|User Remote Login|A
+EASY|Bahasa pemrograman yang sering digunakan untuk membuat halaman web adalah...|HTML|SQL|Assembly|Pascal|A
+MEDIUM|Protokol standar yang digunakan untuk mengirim halaman web secara aman adalah...|FTP|HTTP|HTTPS|SMTP|C
+MEDIUM|Satu Byte terdiri dari berapa Bit?|4 Bit|8 Bit|16 Bit|32 Bit|B
+MEDIUM|Bahasa pemrograman C pertama kali dikembangkan oleh...|Guido van Rossum|James Gosling|Dennis Ritchie|Bjarne Stroustrup|C
+MEDIUM|Sistem manajemen basis data relasional menggunakan bahasa query...|CSS|SQL|JSON|XML|B
+MEDIUM|Komponen komputer yang berfungsi menyimpan data secara permanen adalah...|RAM|Cache|SSD atau HDD|Register|C
+MEDIUM|Kepanjangan dari DNS dalam jaringan komputer adalah...|Domain Name System|Digital Network Service|Data Node Server|Dynamic Name Storage|A
+MEDIUM|Perintah dasar pada Git untuk mengirim perubahan ke repository jarak jauh adalah...|git pull|git clone|git push|git status|C
+MEDIUM|Alamat unik yang diberikan kepada setiap perangkat di jaringan komputer disebut...|MAC Address|IP Address|Port Number|Subnet Mask|B
+MEDIUM|Struktur data yang bekerja dengan prinsip LIFO (Last In First Out) adalah...|Queue|Stack|Linked List|Tree|B
+MEDIUM|Format file yang umum digunakan untuk pertukaran data ringan berbasis teks adalah...|MP4|PNG|JSON|EXE|C
+HARD|Port standar yang digunakan oleh protokol SSH adalah...|21|22|80|443|B
+HARD|Kompleksitas waktu rata-rata untuk algoritma pencarian biner (Binary Search) adalah...|O(n)|O(n^2)|O(log n)|O(1)|C
+HARD|Dalam bahasa C, fungsi yang digunakan untuk membandingkan dua string adalah...|strcpy|strlen|strcmp|strcat|C
+HARD|Model arsitektur jaringan OSI memiliki berapa lapisan (layer)?|5|6|7|8|C
+HARD|Perintah Linux untuk mengubah hak akses (permission) sebuah file adalah...|chown|chmod|mkdir|grep|B
+HARD|Struktur data yang bekerja dengan prinsip FIFO (First In First Out) adalah...|Stack|Heap|Queue|Graph|C
+HARD|Pada sistem bilangan biner, angka desimal 13 ditulis sebagai...|1011|1100|1101|1110|C
+HARD|Kependekan dari API dalam pengembangan perangkat lunak adalah...|Application Programming Interface|Advanced Program Integration|Automated Protocol Input|Application Process Index|A
+HARD|Dalam bahasa C, simbol operator untuk mengambil alamat memori suatu variabel adalah...|*|&|%|#|B
+HARD|Protokol yang bertugas menerjemahkan alamat IP menjadi alamat fisik (MAC) adalah...|ARP|DHCP|ICMP|TCP|A
