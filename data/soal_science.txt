@@ -1,0 +1,30 @@
+EASY|Planet terdekat dengan Matahari dalam tata surya kita adalah...|Venus|Merkurius|Mars|Bumi|B
+EASY|Rumus kimia untuk air adalah...|CO2|H2O|O2|NaCl|B
+EASY|Organ tubuh manusia yang berfungsi memompa darah adalah...|Paru-paru|Hati|Jantung|Ginjal|C
+EASY|Gas yang paling banyak terdapat di atmosfer Bumi adalah...|Oksigen|Karbon dioksida|Nitrogen|Hidrogen|C
+EASY|Proses tumbuhan membuat makanan sendiri dengan bantuan cahaya matahari disebut...|Respirasi|Fotosintesis|Transpirasi|Fermentasi|B
+EASY|Satuan internasional (SI) untuk gaya adalah...|Joule|Watt|Newton|Pascal|C
+EASY|Hewan yang berkembang biak dengan cara bertelur disebut...|Vivipar|Ovipar|Ovovivipar|Mamalia|B
+EASY|Bagian sel tumbuhan yang memberi warna hijau adalah...|Mitokondria|Nukleus|Kloroplas|Vakuola|C
+EASY|Perubahan wujud benda dari cair menjadi gas disebut...|Membeku|Mencair|Menguap|Menyublim|C
+EASY|Planet terbesar dalam tata surya kita adalah...|Saturnus|Jupiter|Uranus|Neptunus|B
+MEDIUM|Kecepatan cahaya di ruang hampa sekitar...|300.000 km/detik|150.000 km/detik|30.000 km/detik|3.000 km/detik|A
+MEDIUM|Unsur kimia dengan simbol Fe adalah...|Fluorin|Fermium|Besi|Fosfor|C
+MEDIUM|Bagian otak yang berperan utama dalam menjaga keseimbangan tubuh adalah...|Otak besar|Otak kecil|Sumsum tulang belakang|Hipotalamus|B
+MEDIUM|Hukum gerak Newton yang menyatakan F = m x a adalah hukum Newton ke...|Satu|Dua|Tiga|Empat|B
+MEDIUM|Sel darah yang berfungsi mengangkut oksigen ke seluruh tubuh adalah...|Leukosit|Trombosit|Eritrosit|Plasma|C
+MEDIUM|Skala pH untuk larutan yang bersifat netral adalah...|0|5|7|14|C
+MEDIUM|Logam yang berwujud cair pada suhu kamar adalah...|Timbal|Raksa|Aluminium|Tembaga|B
+MEDIUM|Lapisan atmosfer tempat terjadinya fenomena cuaca seperti hujan dan awan adalah...|Stratosfer|Troposfer|Mesosfer|Termosfer|B
+MEDIUM|Alat yang digunakan untuk mengukur tekanan udara adalah...|Termometer|Anemometer|Barometer|Higrometer|C
+MEDIUM|Enzim di air liur yang membantu memecah amilum menjadi gula sederhana adalah...|Pepsin|Lipase|Amilase|Tripsin|C
+HARD|Partikel subatomik yang bermuatan netral di dalam inti atom adalah...|Proton|Elektron|Neutron|Foton|C
+HARD|Hukum kekekalan energi juga dikenal sebagai hukum termodinamika ke...|Nol|Satu|Dua|Tiga|B
+HARD|Jumlah kromosom normal pada sel tubuh manusia adalah...|23 pasang|24 pasang|46 pasang|48 pasang|A
+HARD|Unsur kimia yang memiliki nomor atom 6 adalah...|Nitrogen|Oksigen|Karbon|Boron|C
+HARD|Fenomena pergeseran frekuensi gelombang akibat gerak relatif sumber dan pengamat disebut...|Efek Tyndall|Efek Doppler|Efek Fotolistrik|Efek Rumah Kaca|B
+HARD|Bagian ginjal yang berfungsi sebagai unit penyaring darah terkecil adalah...|Alveolus|Nefron|Neuron|Vili|B
+HARD|Satuan internasional untuk hambatan listrik adalah...|Ampere|Volt|Ohm|Watt|C
+HARD|Jenis ikatan kimia yang terjadi akibat penggunaan bersama pasangan elektron adalah...|Ikatan ion|Ikatan kovalen|Ikatan logam|Ikatan hidrogen|B
+HARD|Penemu teori relativitas umum adalah...|Isaac Newton|Niels Bohr|Albert Einstein|Max Planck|C
+HARD|Proses pembelahan sel yang menghasilkan dua sel anak identik secara genetik adalah...|Meiosis|Mitosis|Osmosis|Difusi|B
