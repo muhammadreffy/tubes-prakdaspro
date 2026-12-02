@@ -1,0 +1,30 @@
+EASY|Ibu kota negara Indonesia adalah...|Bandung|Jakarta|Surabaya|Medan|B
+EASY|Warna bendera negara Indonesia adalah...|Merah dan Biru|Putih dan Hijau|Merah dan Putih|Kuning dan Merah|C
+EASY|Jumlah provinsi di Pulau Jawa saat ini ada...|4|5|6|7|C
+EASY|Hewan yang dikenal sebagai raja hutan adalah...|Harimau|Singa|Serigala|Beruang|B
+EASY|Mata uang resmi negara Jepang adalah...|Won|Yuan|Yen|Baht|C
+EASY|Bulan pertama dalam kalender Masehi adalah...|Februari|Januari|Maret|Desember|B
+EASY|Alat musik tradisional angklung berasal dari daerah...|Jawa Tengah|Jawa Barat|Bali|Sumatera Barat|B
+EASY|Benua terbesar di dunia adalah...|Afrika|Eropa|Asia|Amerika|C
+EASY|Hari Kemerdekaan Indonesia diperingati setiap tanggal...|17 Agustus|10 November|28 Oktober|1 Juni|A
+EASY|Samudra terluas di dunia adalah...|Samudra Hindia|Samudra Atlantik|Samudra Pasifik|Samudra Arktik|C
+MEDIUM|Ibu kota negara Australia adalah...|Sydney|Melbourne|Canberra|Perth|C
+MEDIUM|Sungai terpanjang di dunia yang terletak di Afrika adalah...|Sungai Amazon|Sungai Nil|Sungai Yangtze|Sungai Mississippi|B
+MEDIUM|Candi Borobudur terletak di provinsi...|Jawa Timur|DI Yogyakarta|Jawa Tengah|Jawa Barat|C
+MEDIUM|Organisasi negara-negara Asia Tenggara disebut...|APEC|ASEAN|NATO|OPEC|B
+MEDIUM|Negara yang dijuluki Negeri Tirai Bambu adalah...|Jepang|Korea Selatan|Thailand|Tiongkok|D
+MEDIUM|Gunung tertinggi di dunia adalah...|Gunung Kilimanjaro|Gunung Fuji|Gunung Everest|Gunung Elbrus|C
+MEDIUM|Bahasa resmi negara Brasil adalah...|Spanyol|Portugis|Prancis|Inggris|B
+MEDIUM|Penghargaan bergengsi di bidang perfilman Amerika Serikat adalah...|Grammy|Pulitzer|Oscar|Nobel|C
+MEDIUM|Danau terbesar di Indonesia adalah...|Danau Singkarak|Danau Toba|Danau Poso|Danau Maninjau|B
+MEDIUM|Menara Eiffel terletak di kota...|Roma|London|Berlin|Paris|D
+HARD|Negara dengan jumlah pulau terbanyak di dunia adalah...|Indonesia|Filipina|Swedia|Norwegia|C
+HARD|Mata uang resmi negara Swiss adalah...|Euro|Franc Swiss|Krona|Pound|B
+HARD|Selat yang memisahkan Pulau Jawa dan Pulau Sumatera adalah...|Selat Bali|Selat Makassar|Selat Sunda|Selat Malaka|C
+HARD|Ibu kota negara Kanada adalah...|Toronto|Vancouver|Montreal|Ottawa|D
+HARD|Lagu kebangsaan negara Inggris berjudul...|La Marseillaise|God Save the King|The Star-Spangled Banner|Advance Australia Fair|B
+HARD|Museum Louvre yang terkenal berada di kota...|Madrid|Wina|Paris|Amsterdam|C
+HARD|Gunung tertinggi di Benua Afrika adalah...|Gunung Kenya|Gunung Atlas|Gunung Kilimanjaro|Gunung Meru|C
+HARD|Negara yang tidak memiliki garis pantai di Amerika Selatan adalah...|Uruguay|Bolivia|Ekuador|Peru|B
+HARD|Suku asli negara Selandia Baru dikenal dengan nama...|Aborigin|Maori|Inuit|Sami|B
+HARD|Kantor pusat Perserikatan Bangsa-Bangsa berada di kota...|Jenewa|London|New York|Den Haag|C
